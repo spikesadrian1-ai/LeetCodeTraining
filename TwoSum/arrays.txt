@@ -1,0 +1,120 @@
+﻿
+    public int[] TwoSum(int[] nums, int target) {
+        Map<Integer, Integer> map = new HashMap<>();
+        for (int i = 0; i < nums.Length; i++)
+        {
+            int cur = nums[i];
+            //
+            //
+            int x = target - cur;
+            
+
+        }
+
+        if (map.containsKey(x))
+        {
+            return new int[] {map.get(x), i };
+        }
+        map.put(cur, i);
+        return null;
+    }
+
+        //can be any length
+        int[] example1 = [1, 2, 3];
+
+        //must have length of two
+        int[] example2 = [1, 2];
+
+        //multi-dimensional variable length
+        int[,] example3 = new int[,] { { 1, 2, 3 }, { 4, 5, 6 } };
+
+        //multi-dimensional fixed length
+        int[,] example4 = new int[1, 2] { { 1, 2 } };
+
+        //array of array (jagged)
+        int[][] example5 = new int[5][];
+
+        // Implicitly typed array
+        //var a = new[] { 1, 10, 100, 1000 }; // int[]
+
+        // Accessing elements
+        //Console.WriteLine(a[0]); // Outputs 1
+
+        //        // Declare a jagged array
+        //        int[][] jaggedArray = new int[3][];
+
+        //        // Initialize the elements
+        //        jaggedArray[0] = new int[] {1, 3, 5, 7, 9};
+        //    jaggedArray[1] = new int[] {0, 2, 4, 6};
+        //jaggedArray[2] = new int[] { 11, 22 };
+
+        //// Accessing elements
+        //Console.WriteLine(jaggedArray[0][1]); // Outputs 3
+
+        //// Declare a two-dimensional array
+        //int[,] multiDimensionalArray1 = new int[2, 3];
+
+        //// Initialize and set array element values
+        //int[,] multiDimensionalArray2 = { { 1, 2, 3 }, { 4, 5, 6 } };
+
+        //// Accessing elements
+        //Console.WriteLine(multiDimensionalArray2[0, 0]); // Outputs 1
+        //Console.WriteLine(multiDimensionalArray2[1, 2]); // Outputs 6
+
+
+Important Considerations
+
+Arrays implement the IList, IEnumerable, and for single-dimensional arrays, IList<T> and IEnumerable<T>.
+
+The size of an array is determined when the instance is created and cannot be changed.
+
+Arrays can be passed as arguments to methods, and modifications to the array within the method will persist outside the method.
+
+When using array initializers, C# allows a trailing comma for easier modification and generation of element lists.
+
+In summary, arrays in C# are versatile and fundamental data structures that are essential for managing collections of data. They provide a way to store, access, and manipulate multiple values efficiently. Understanding how to declare, initialize, and work with different types of arrays is crucial for any C# developer
+
+
+
+            ///////////////////////////////////////////////////////////////
+            /// .NET FRAMEWORK 4.5+ DESKTOP APP
+            /// REMOVE DUPLICATES FROM MULTIPLE ARRAYS
+
+            //for (int i = 0; i < dt.Rows.Count; i++)
+            //{
+            //    comboBox1.Items.Add(dt.Rows[i]["Formation_Type"]);
+            //}
+            //sqlCon.Close();
+
+            ////comboBox1.Items.Clear();
+            ////comboBox2.Items.Clear();
+
+            // OR 
+            //
+            // SENDS SELECTIONS TO COMBOBOX
+            //ListBox.SelectedObjectCollection selecteContractIDs = listBox1.SelectedItems;
+            //foreach (string contract_ID in selecteContractIDs)
+            //{
+            //    textBox9.Items.Add(contract_ID);
+            //    listBox2.Items.Add(contract_ID);
+            //}
+
+            ////Remove duplicates from COMBOBOX array
+            //List<object> IDs = new List<object>();
+            //foreach (object o1 in comboBox1.Items)
+            //{
+            //    if (!IDs.Contains(o1))
+            //    {
+            //        IDs.Add(o1);
+            //    }
+            //}
+
+            ////ADDS SELECTED ITEMS TO LISTBOX
+            //foreach (object ID in comboBox1.Items)
+            //{
+            //    subTract_IDComboBox.Items.Add(ID).ToString();
+            //}
+
+
+            //subTract_IDComboBox.Items.Clear();
+            //subTract_IDComboBox.Items.AddRange(IDs.ToArray());  // string does not show up at the '0' position

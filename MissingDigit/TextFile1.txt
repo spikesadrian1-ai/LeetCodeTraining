@@ -1,0 +1,36 @@
+﻿[3x + 12 = 42] 
+ Ax + B =  C
+ X = (C - B)/A
+[x = 10]
+ 10 = (42 - 12)/3
+
+4x + 9 = 36
+x = (36 - 9)/4 ["6.75"]
+
+TEST for accuracy:
+3x + 10 = 25 || 25-10=15/3=5
+3(5) + 10 = 25
+
+string a = 3;
+string b = 12;
+string c = 42;
+
+static MissingDigit(string str)
+{
+   // IDENTIFY PARAMS/CONST?/VARIABLES
+   string x;	
+   string UserInputA = a [3];   
+   string UserInputB = b [12];
+   string TotalAmountC = c [42];
+       
+   // LOGIC TO OBTAIN DATA
+   Console.ReadLine($"Please enter parameter C:{TotalAmountC}");
+   Console.ReadLine($"Please enter parameter B:{UserInputB}"); 
+   Console.ReadLine($"Please enter parameter A:{UserInputA}");
+   
+   // FORMULA STRUCTURE
+   x = (TotalAmountC - UserInputB)/UserInputA;
+
+   return x;	
+}
+
